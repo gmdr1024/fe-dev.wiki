@@ -5,13 +5,13 @@
   * simple syntax
 
 # Options
-## Pug (Jade)
+## [Nunjucks](https://mozilla.github.io/nunjucks/)  【Selected】
 
-## Handlebars / Mustache
+## [Pug(=Jade)](https://pugjs.org/api/getting-started.html)
 
-## ejs
+## [Handlebars](https://handlebarsjs.com/) / Mustache(https://mustache.github.io/)]
 
-## Nunjucks
+## [ejs](https://ejs.co/)
 
-# Addition 
-https://www.npmtrends.com/pug-vs-jade-vs-mustache-vs-handlebars-vs-nunjucks-vs-ejs
+# Addition
+* [npm trends](https://www.npmtrends.com/pug-vs-jade-vs-mustache-vs-handlebars-vs-nunjucks-vs-ejs)
