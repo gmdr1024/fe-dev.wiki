@@ -2,10 +2,10 @@
 * Render HTML mock
 
 # Requirement
-* for front-end beginner
-  * popular
-  * long duration maintenance
-  * simple syntax
+* For front-end beginner
+  * Popular
+  * Long duration maintenance
+  * Simple syntax
 
 # Options
 ## [Nunjucks](https://mozilla.github.io/nunjucks/)  【Selected】
