@@ -6,6 +6,7 @@
   * Popular
   * Long duration maintenance
   * Simple syntax (based HTML syntax)
+  * Functional
 
 # Options
 ## [Nunjucks](https://mozilla.github.io/nunjucks/)  【Selected】
