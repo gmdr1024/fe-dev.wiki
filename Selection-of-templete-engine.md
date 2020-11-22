@@ -2,6 +2,7 @@
 * Render HTML mock
 
 # Requirement
+* Work on Node.js
 * For front-end beginner
   * Popular
   * Long duration maintenance
